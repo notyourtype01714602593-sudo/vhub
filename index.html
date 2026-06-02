@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vhub</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+}
+
+a{
+text-decoration:none;
+color:white;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 25px;
+background:#111;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+background:linear-gradient(90deg,#8b5cf6,#ff4fd8);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+display:flex;
+gap:20px;
+}
+
+.nav-links a:hover{
+color:#ff4fd8;
+}
+
+/* Categories */
+
+.categories{
+display:flex;
+gap:12px;
+overflow-x:auto;
+padding:20px;
+}
+
+.categories button{
+padding:10px 18px;
+border:none;
+border-radius:30px;
+background:#181818;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+.categories button:hover{
+background:#8b5cf6;
+transform:translateY(-3px);
+}
+
+/* Section */
+
+.section{
+padding:20px;
+}
+
+.section-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.view-more{
+color:#ff4fd8;
+font-weight:bold;
+}
+
+/* Movies Grid */
+
+.movies{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+gap:20px;
+}
+
+.card{
+background:#151515;
+border-radius:12px;
+overflow:hidden;
+position:relative;
+transition:.4s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 20px #a855f7;
+}
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.quality{
+position:absolute;
+top:10px;
+right:10px;
+padding:4px 8px;
+font-size:12px;
+font-weight:bold;
+border-radius:5px;
+}
+
+.webrip{
+background:#22c55e;
+}
+
+.bluray{
+background:#3b82f6;
+}
+
+.hdtc{
+background:#f97316;
+}
+
+.content{
+padding:12px;
+}
+
+.content h3{
+font-size:16px;
+margin-bottom:8px;
+}
+
+.content p{
+font-size:13px;
+color:#ccc;
+}
+
+/* Floating Contact */
+
+.contact-btn{
+position:fixed;
+bottom:25px;
+right:25px;
+width:60px;
+height:60px;
+border-radius:50%;
+border:none;
+background:linear-gradient(135deg,#8b5cf6,#ff4fd8);
+color:white;
+font-size:22px;
+cursor:pointer;
+box-shadow:0 0 20px #ff4fd8;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.logo{
+font-size:28px;
+}
+
+.movies{
+grid-template-columns:repeat(2,1fr);
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">Vhub</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">Movies</a>
+<a href="#">Series</a>
+<a href="#">Top IMDb</a>
+</div>
+</nav>
+
+<div class="categories">
+<button>Featured</button>
+<button>Most Favorite</button>
+<button>Top IMDb</button>
+<button>Action</button>
+<button>Horror</button>
+<button>Drama</button>
+<button>Anime</button>
+</div>
+
+<section class="section">
+
+<div class="section-header">
+<h2>Featured Movies</h2>
+<a href="#" class="view-more">View More →</a>
+</div>
+
+<div class="movies">
+
+<div class="card">
+<span class="quality webrip">WebRip</span>
+<img src="https://via.placeholder.com/300x450" alt="">
+<div class="content">
+<h3>Dune Part Two</h3>
+<p>An epic sci-fi adventure continues.</p>
+</div>
+</div>
+
+<div class="card">
+<span class="quality bluray">BluRay</span>
+<img src="https://via.placeholder.com/300x450" alt="">
+<div class="content">
+<h3>John Wick 4</h3>
+<p>Action-packed assassin thriller.</p>
+</div>
+</div>
+
+<div class="card">
+<span class="quality hdtc">HDTC</span>
+<img src="https://via.placeholder.com/300x450" alt="">
+<div class="content">
+<h3>Oppenheimer</h3>
+<p>The story of the atomic bomb.</p>
+</div>
+</div>
+
+<div class="card">
+<span class="quality webrip">WebRip</span>
+<img src="https://via.placeholder.com/300x450" alt="">
+<div class="content">
+<h3>The Batman</h3>
+<p>Dark detective action thriller.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<button class="contact-btn">✉</button>
+
+</body>
+</html>
